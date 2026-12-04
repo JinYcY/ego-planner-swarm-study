@@ -1,0 +1,73 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground grid (1 m)
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 26
+      Color: 68; 85; 107
+      Alpha: 0.45
+    - Class: rviz/PointCloud2
+      Name: Static facility
+      Enabled: true
+      Topic: /map_generator/global_cloud
+      Queue Size: 2
+      Style: Squares
+      Size (Pixels): 3
+      Color Transformer: FlatColor
+      Color: 158; 175; 198
+    - Class: rviz/MarkerArray
+      Name: Numbered inspection points
+      Enabled: true
+      Marker Topic: /course/inspection
+    - Class: rviz/MarkerArray
+      Name: Straight-line assignment
+      Enabled: true
+      Marker Topic: /course/assigned_routes
+    - Class: rviz/Path
+      Name: UAV 0 odometry trace
+      Enabled: true
+      Topic: /drone_0_odom_visualization/path
+      Color: 38; 204; 255
+      Line Style: Billboards
+      Line Width: 0.09
+    - Class: rviz/Path
+      Name: UAV 1 odometry trace
+      Enabled: true
+      Topic: /drone_1_odom_visualization/path
+      Color: 255; 148; 46
+      Line Style: Billboards
+      Line Width: 0.09
+    - Class: rviz/Marker
+      Name: UAV 0
+      Enabled: true
+      Marker Topic: /drone_0_odom_visualization/robot
+    - Class: rviz/Marker
+      Name: UAV 1
+      Enabled: true
+      Marker Topic: /drone_1_odom_visualization/robot
+  Enabled: true
+  Global Options:
+    Background Color: 16; 24; 39
+    Fixed Frame: world
+    Frame Rate: 30
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 30
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.5
+      Pitch: 1.08
+      Yaw: 4.71
+      Near Clip Distance: 0.01
+Window Geometry:
+  Width: 1160
+  Height: 700
+  X: 30
+  Y: 30

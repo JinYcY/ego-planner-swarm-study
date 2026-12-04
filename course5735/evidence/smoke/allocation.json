@@ -1,0 +1,22 @@
+{
+  "routes": [
+    [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    [
+      "P5",
+      "P6",
+      "P4"
+    ]
+  ],
+  "algorithm": "smoke",
+  "map_id": "training-facility-v1",
+  "estimated_per_drone_m": [
+    12.024947127348513,
+    16.895283995559744
+  ],
+  "estimated_longest_m": 16.895283995559744,
+  "estimated_total_m": 28.920231122908255
+}

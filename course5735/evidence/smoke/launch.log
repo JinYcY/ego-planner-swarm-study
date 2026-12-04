@@ -1,0 +1,563 @@
+... logging to /home/ego/course5735-work/verification.bHxa7M/smoke/ros_logs/2a52eb2e-efc2-11f1-8298-9fd67f594aaf/roslaunch-LAPTOP-HGBM2AEV-628.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/ego/course5735-work/verification.bHxa7M/smoke/course.generated.launch
+[1mstarted roslaunch server http://127.0.0.1:35031/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /drone_0_ego_planner_node/bspline/limit_acc: 3.0
+ * /drone_0_ego_planner_node/bspline/limit_ratio: 1.1
+ * /drone_0_ego_planner_node/bspline/limit_vel: 2.0
+ * /drone_0_ego_planner_node/fsm/emergency_time: 1.0
+ * /drone_0_ego_planner_node/fsm/fail_safe: True
+ * /drone_0_ego_planner_node/fsm/flight_type: 2
+ * /drone_0_ego_planner_node/fsm/planning_horizen_time: 3.0
+ * /drone_0_ego_planner_node/fsm/planning_horizon: 7.5
+ * /drone_0_ego_planner_node/fsm/realworld_experiment: True
+ * /drone_0_ego_planner_node/fsm/thresh_no_replan_meter: 1.0
+ * /drone_0_ego_planner_node/fsm/thresh_replan_time: 1.0
+ * /drone_0_ego_planner_node/fsm/waypoint0_x: -4.0
+ * /drone_0_ego_planner_node/fsm/waypoint0_y: -3.8
+ * /drone_0_ego_planner_node/fsm/waypoint0_z: 1.2
+ * /drone_0_ego_planner_node/fsm/waypoint1_x: 0.0
+ * /drone_0_ego_planner_node/fsm/waypoint1_y: -4.2
+ * /drone_0_ego_planner_node/fsm/waypoint1_z: 1.2
+ * /drone_0_ego_planner_node/fsm/waypoint2_x: 4.0
+ * /drone_0_ego_planner_node/fsm/waypoint2_y: -4.2
+ * /drone_0_ego_planner_node/fsm/waypoint2_z: 1.2
+ * /drone_0_ego_planner_node/fsm/waypoint3_x: 4.0
+ * /drone_0_ego_planner_node/fsm/waypoint3_y: -4.2
+ * /drone_0_ego_planner_node/fsm/waypoint3_z: 1.2
+ * /drone_0_ego_planner_node/fsm/waypoint4_x: 4.0
+ * /drone_0_ego_planner_node/fsm/waypoint4_y: -4.2
+ * /drone_0_ego_planner_node/fsm/waypoint4_z: 1.2
+ * /drone_0_ego_planner_node/fsm/waypoint_num: 3
+ * /drone_0_ego_planner_node/grid_map/cx: 321.04638671875
+ * /drone_0_ego_planner_node/grid_map/cy: 243.44969177246094
+ * /drone_0_ego_planner_node/grid_map/depth_filter_margin: 2
+ * /drone_0_ego_planner_node/grid_map/depth_filter_maxdist: 5.0
+ * /drone_0_ego_planner_node/grid_map/depth_filter_mindist: 0.2
+ * /drone_0_ego_planner_node/grid_map/depth_filter_tolerance: 0.15
+ * /drone_0_ego_planner_node/grid_map/frame_id: world
+ * /drone_0_ego_planner_node/grid_map/fx: 387.229248046875
+ * /drone_0_ego_planner_node/grid_map/fy: 387.229248046875
+ * /drone_0_ego_planner_node/grid_map/ground_height: -0.01
+ * /drone_0_ego_planner_node/grid_map/k_depth_scaling_factor: 1000.0
+ * /drone_0_ego_planner_node/grid_map/local_map_margin: 10
+ * /drone_0_ego_planner_node/grid_map/local_update_range_x: 5.5
+ * /drone_0_ego_planner_node/grid_map/local_update_range_y: 5.5
+ * /drone_0_ego_planner_node/grid_map/local_update_range_z: 4.5
+ * /drone_0_ego_planner_node/grid_map/map_size_x: 26.0
+ * /drone_0_ego_planner_node/grid_map/map_size_y: 18.0
+ * /drone_0_ego_planner_node/grid_map/map_size_z: 4.0
+ * /drone_0_ego_planner_node/grid_map/max_ray_length: 4.5
+ * /drone_0_ego_planner_node/grid_map/min_ray_length: 0.1
+ * /drone_0_ego_planner_node/grid_map/obstacles_inflation: 0.099
+ * /drone_0_ego_planner_node/grid_map/p_hit: 0.65
+ * /drone_0_ego_planner_node/grid_map/p_max: 0.9
+ * /drone_0_ego_planner_node/grid_map/p_min: 0.12
+ * /drone_0_ego_planner_node/grid_map/p_miss: 0.35
+ * /drone_0_ego_planner_node/grid_map/p_occ: 0.8
+ * /drone_0_ego_planner_node/grid_map/pose_type: 1
+ * /drone_0_ego_planner_node/grid_map/resolution: 0.1
+ * /drone_0_ego_planner_node/grid_map/show_occ_time: False
+ * /drone_0_ego_planner_node/grid_map/skip_pixel: 2
+ * /drone_0_ego_planner_node/grid_map/use_depth_filter: True
+ * /drone_0_ego_planner_node/grid_map/virtual_ceil_height: 2.9
+ * /drone_0_ego_planner_node/grid_map/visualization_truncate_height: 1.8
+ * /drone_0_ego_planner_node/manager/control_points_distance: 0.4
+ * /drone_0_ego_planner_node/manager/drone_id: 0
+ * /drone_0_ego_planner_node/manager/feasibility_tolerance: 0.05
+ * /drone_0_ego_planner_node/manager/max_acc: 3.0
+ * /drone_0_ego_planner_node/manager/max_jerk: 4.0
+ * /drone_0_ego_planner_node/manager/max_vel: 2.0
+ * /drone_0_ego_planner_node/manager/planning_horizon: 7.5
+ * /drone_0_ego_planner_node/manager/use_distinctive_trajs: True
+ * /drone_0_ego_planner_node/optimization/dist0: 0.5
+ * /drone_0_ego_planner_node/optimization/lambda_collision: 0.5
+ * /drone_0_ego_planner_node/optimization/lambda_feasibility: 0.1
+ * /drone_0_ego_planner_node/optimization/lambda_fitness: 1.0
+ * /drone_0_ego_planner_node/optimization/lambda_smooth: 1.0
+ * /drone_0_ego_planner_node/optimization/max_acc: 3.0
+ * /drone_0_ego_planner_node/optimization/max_vel: 2.0
+ * /drone_0_ego_planner_node/optimization/swarm_clearance: 0.5
+ * /drone_0_ego_planner_node/prediction/lambda: 1.0
+ * /drone_0_ego_planner_node/prediction/obj_num: 0
+ * /drone_0_ego_planner_node/prediction/predict_rate: 1.0
+ * /drone_0_odom_visualization/color/a: 1.0
+ * /drone_0_odom_visualization/color/b: 0.0
+ * /drone_0_odom_visualization/color/g: 0.0
+ * /drone_0_odom_visualization/color/r: 0.0
+ * /drone_0_odom_visualization/covariance_scale: 100.0
+ * /drone_0_odom_visualization/drone_id: drone_id
+ * /drone_0_odom_visualization/robot_scale: 1.0
+ * /drone_0_odom_visualization/tf45: False
+ * /drone_0_pcl_render_node/cam_cx: 321.04638671875
+ * /drone_0_pcl_render_node/cam_cy: 243.44969177246094
+ * /drone_0_pcl_render_node/cam_fx: 387.229248046875
+ * /drone_0_pcl_render_node/cam_fy: 387.229248046875
+ * /drone_0_pcl_render_node/cam_height: 480
+ * /drone_0_pcl_render_node/cam_width: 640
+ * /drone_0_pcl_render_node/estimation_rate: 30.0
+ * /drone_0_pcl_render_node/map/x_size: 26.0
+ * /drone_0_pcl_render_node/map/y_size: 18.0
+ * /drone_0_pcl_render_node/map/z_size: 4.0
+ * /drone_0_pcl_render_node/sensing_horizon: 5.0
+ * /drone_0_pcl_render_node/sensing_rate: 30.0
+ * /drone_0_poscmd_2_odom/init_x: -8.0
+ * /drone_0_poscmd_2_odom/init_y: -4.0
+ * /drone_0_poscmd_2_odom/init_z: 1.2
+ * /drone_0_traj_server/traj_server/time_forward: 1.0
+ * /drone_1_ego_planner_node/bspline/limit_acc: 3.0
+ * /drone_1_ego_planner_node/bspline/limit_ratio: 1.1
+ * /drone_1_ego_planner_node/bspline/limit_vel: 2.0
+ * /drone_1_ego_planner_node/fsm/emergency_time: 1.0
+ * /drone_1_ego_planner_node/fsm/fail_safe: True
+ * /drone_1_ego_planner_node/fsm/flight_type: 2
+ * /drone_1_ego_planner_node/fsm/planning_horizen_time: 3.0
+ * /drone_1_ego_planner_node/fsm/planning_horizon: 7.5
+ * /drone_1_ego_planner_node/fsm/realworld_experiment: True
+ * /drone_1_ego_planner_node/fsm/thresh_no_replan_meter: 1.0
+ * /drone_1_ego_planner_node/fsm/thresh_replan_time: 1.0
+ * /drone_1_ego_planner_node/fsm/waypoint0_x: -4.0
+ * /drone_1_ego_planner_node/fsm/waypoint0_y: 3.8
+ * /drone_1_ego_planner_node/fsm/waypoint0_z: 1.2
+ * /drone_1_ego_planner_node/fsm/waypoint1_x: 4.5
+ * /drone_1_ego_planner_node/fsm/waypoint1_y: 0.6
+ * /drone_1_ego_planner_node/fsm/waypoint1_z: 1.2
+ * /drone_1_ego_planner_node/fsm/waypoint2_x: 8.0
+ * /drone_1_ego_planner_node/fsm/waypoint2_y: -0.9
+ * /drone_1_ego_planner_node/fsm/waypoint2_z: 1.2
+ * /drone_1_ego_planner_node/fsm/waypoint3_x: 8.0
+ * /drone_1_ego_planner_node/fsm/waypoint3_y: -0.9
+ * /drone_1_ego_planner_node/fsm/waypoint3_z: 1.2
+ * /drone_1_ego_planner_node/fsm/waypoint4_x: 8.0
+ * /drone_1_ego_planner_node/fsm/waypoint4_y: -0.9
+ * /drone_1_ego_planner_node/fsm/waypoint4_z: 1.2
+ * /drone_1_ego_planner_node/fsm/waypoint_num: 3
+ * /drone_1_ego_planner_node/grid_map/cx: 321.04638671875
+ * /drone_1_ego_planner_node/grid_map/cy: 243.44969177246094
+ * /drone_1_ego_planner_node/grid_map/depth_filter_margin: 2
+ * /drone_1_ego_planner_node/grid_map/depth_filter_maxdist: 5.0
+ * /drone_1_ego_planner_node/grid_map/depth_filter_mindist: 0.2
+ * /drone_1_ego_planner_node/grid_map/depth_filter_tolerance: 0.15
+ * /drone_1_ego_planner_node/grid_map/frame_id: world
+ * /drone_1_ego_planner_node/grid_map/fx: 387.229248046875
+ * /drone_1_ego_planner_node/grid_map/fy: 387.229248046875
+ * /drone_1_ego_planner_node/grid_map/ground_height: -0.01
+ * /drone_1_ego_planner_node/grid_map/k_depth_scaling_factor: 1000.0
+ * /drone_1_ego_planner_node/grid_map/local_map_margin: 10
+ * /drone_1_ego_planner_node/grid_map/local_update_range_x: 5.5
+ * /drone_1_ego_planner_node/grid_map/local_update_range_y: 5.5
+ * /drone_1_ego_planner_node/grid_map/local_update_range_z: 4.5
+ * /drone_1_ego_planner_node/grid_map/map_size_x: 26.0
+ * /drone_1_ego_planner_node/grid_map/map_size_y: 18.0
+ * /drone_1_ego_planner_node/grid_map/map_size_z: 4.0
+ * /drone_1_ego_planner_node/grid_map/max_ray_length: 4.5
+ * /drone_1_ego_planner_node/grid_map/min_ray_length: 0.1
+ * /drone_1_ego_planner_node/grid_map/obstacles_inflation: 0.099
+ * /drone_1_ego_planner_node/grid_map/p_hit: 0.65
+ * /drone_1_ego_planner_node/grid_map/p_max: 0.9
+ * /drone_1_ego_planner_node/grid_map/p_min: 0.12
+ * /drone_1_ego_planner_node/grid_map/p_miss: 0.35
+ * /drone_1_ego_planner_node/grid_map/p_occ: 0.8
+ * /drone_1_ego_planner_node/grid_map/pose_type: 1
+ * /drone_1_ego_planner_node/grid_map/resolution: 0.1
+ * /drone_1_ego_planner_node/grid_map/show_occ_time: False
+ * /drone_1_ego_planner_node/grid_map/skip_pixel: 2
+ * /drone_1_ego_planner_node/grid_map/use_depth_filter: True
+ * /drone_1_ego_planner_node/grid_map/virtual_ceil_height: 2.9
+ * /drone_1_ego_planner_node/grid_map/visualization_truncate_height: 1.8
+ * /drone_1_ego_planner_node/manager/control_points_distance: 0.4
+ * /drone_1_ego_planner_node/manager/drone_id: 1
+ * /drone_1_ego_planner_node/manager/feasibility_tolerance: 0.05
+ * /drone_1_ego_planner_node/manager/max_acc: 3.0
+ * /drone_1_ego_planner_node/manager/max_jerk: 4.0
+ * /drone_1_ego_planner_node/manager/max_vel: 2.0
+ * /drone_1_ego_planner_node/manager/planning_horizon: 7.5
+ * /drone_1_ego_planner_node/manager/use_distinctive_trajs: True
+ * /drone_1_ego_planner_node/optimization/dist0: 0.5
+ * /drone_1_ego_planner_node/optimization/lambda_collision: 0.5
+ * /drone_1_ego_planner_node/optimization/lambda_feasibility: 0.1
+ * /drone_1_ego_planner_node/optimization/lambda_fitness: 1.0
+ * /drone_1_ego_planner_node/optimization/lambda_smooth: 1.0
+ * /drone_1_ego_planner_node/optimization/max_acc: 3.0
+ * /drone_1_ego_planner_node/optimization/max_vel: 2.0
+ * /drone_1_ego_planner_node/optimization/swarm_clearance: 0.5
+ * /drone_1_ego_planner_node/prediction/lambda: 1.0
+ * /drone_1_ego_planner_node/prediction/obj_num: 0
+ * /drone_1_ego_planner_node/prediction/predict_rate: 1.0
+ * /drone_1_odom_visualization/color/a: 1.0
+ * /drone_1_odom_visualization/color/b: 0.0
+ * /drone_1_odom_visualization/color/g: 0.0
+ * /drone_1_odom_visualization/color/r: 0.0
+ * /drone_1_odom_visualization/covariance_scale: 100.0
+ * /drone_1_odom_visualization/drone_id: drone_id
+ * /drone_1_odom_visualization/robot_scale: 1.0
+ * /drone_1_odom_visualization/tf45: False
+ * /drone_1_pcl_render_node/cam_cx: 321.04638671875
+ * /drone_1_pcl_render_node/cam_cy: 243.44969177246094
+ * /drone_1_pcl_render_node/cam_fx: 387.229248046875
+ * /drone_1_pcl_render_node/cam_fy: 387.229248046875
+ * /drone_1_pcl_render_node/cam_height: 480
+ * /drone_1_pcl_render_node/cam_width: 640
+ * /drone_1_pcl_render_node/estimation_rate: 30.0
+ * /drone_1_pcl_render_node/map/x_size: 26.0
+ * /drone_1_pcl_render_node/map/y_size: 18.0
+ * /drone_1_pcl_render_node/map/z_size: 4.0
+ * /drone_1_pcl_render_node/sensing_horizon: 5.0
+ * /drone_1_pcl_render_node/sensing_rate: 30.0
+ * /drone_1_poscmd_2_odom/init_x: -8.0
+ * /drone_1_poscmd_2_odom/init_y: 4.0
+ * /drone_1_poscmd_2_odom/init_z: 1.2
+ * /drone_1_traj_server/traj_server/time_forward: 1.0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    drone_0_ego_planner_node (ego_planner/ego_planner_node)
+    drone_0_odom_visualization (odom_visualization/odom_visualization)
+    drone_0_pcl_render_node (local_sensing_node/pcl_render_node)
+    drone_0_poscmd_2_odom (poscmd_2_odom/poscmd_2_odom)
+    drone_0_traj_server (ego_planner/traj_server)
+    drone_1_ego_planner_node (ego_planner/ego_planner_node)
+    drone_1_odom_visualization (odom_visualization/odom_visualization)
+    drone_1_pcl_render_node (local_sensing_node/pcl_render_node)
+    drone_1_poscmd_2_odom (poscmd_2_odom/poscmd_2_odom)
+    drone_1_traj_server (ego_planner/traj_server)
+hit: 0.619039
+miss: -0.619039
+min log: -1.99243
+max: 2.19722
+thresh log: 1.38629
+hit: 0.619039
+miss: -0.619039
+min log: -1.99243
+max: 2.19722
+thresh log: 1.38629
+[33m[WARN] [1796375265.457899388]: Global Pointcloud received..[0m
+[33m[WARN] [1796375265.458080857]: Global Pointcloud received..[0m
+[0m[INFO] [1796375265.488534754]: Wait for 1 second.[0m
+[FSM]: from INIT to WAIT_TARGET
+[0m[INFO] [1796375265.485128980]: Wait for 1 second.[0m
+[FSM]: from INIT to WAIT_TARGET
+[33m[WARN] [1796375266.267906709]: [Traj server]: ready.[0m
+[33m[WARN] [1796375266.293757554]: [Traj server]: ready.[0m
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[FSM]: state: WAIT_TARGET
+wait for goal or trigger.
+[33m[WARN] [1796375266.583529608]: Waiting for trigger from [n3ctrl] from RC[0m
+[33m[WARN] [1796375266.585158684]: Waiting for trigger from [n3ctrl] from RC[0m
+Triggered!
+Triggered!
+[TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[47;30m
+[drone 0 replan 0]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=71,time(ms)=0.177,total_t(ms)=0.177,cost=0.009
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000314216[0m,optimize:0.000312032,refine:2.184e-06,avg_time=0.000314216
+refine_success=1
+[FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 0]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=71,time(ms)=0.243,total_t(ms)=0.243,cost=0.009
+[0mtraj 1 success.
+plan_success=1
+[31m[ERROR] [1796375266.879123721]: IN SWARM MODE, REFINE DISABLED![0m
+total time:[42m0.000440828[0m,optimize:0.000368881,refine:7.1947e-05,avg_time=0.000440828
+refine_success=1
+[FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 1]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=18,time(ms)=0.055,total_t(ms)=0.055,cost=0.032
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000127652[0m,optimize:0.000125789,refine:1.863e-06,avg_time=0.000220934
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 1]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=18,time(ms)=0.056,total_t(ms)=0.056,cost=0.032
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000119397[0m,optimize:0.000118976,refine:4.21e-07,avg_time=0.000280113
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 2]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=11,time(ms)=0.021,total_t(ms)=0.021,cost=0.005
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000100943[0m,optimize:9.96e-05,refine:1.343e-06,avg_time=0.000180937
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 2]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=11,time(ms)=0.023,total_t(ms)=0.023,cost=0.005
+[0mtraj 1 success.
+plan_success=1
+total time:[42m8.46e-05[0m,optimize:8.437e-05,refine:2.3e-07,avg_time=0.000214942
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 3]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=33,time(ms)=0.123,total_t(ms)=0.123,cost=0.025
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000213044[0m,optimize:0.000211271,refine:1.773e-06,avg_time=0.000188964
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 3]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=1,time(ms)=0.007,total_t(ms)=0.007,cost=0.001
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000109098[0m,optimize:0.000108817,refine:2.81e-07,avg_time=0.000188481
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 4]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=27,time(ms)=0.077,total_t(ms)=0.077,cost=0.008
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000151699[0m,optimize:0.000150055,refine:1.644e-06,avg_time=0.000181511
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 4]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=9,time(ms)=0.042,total_t(ms)=0.043,cost=0.006
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000162688[0m,optimize:0.000162398,refine:2.9e-07,avg_time=0.000183322
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 5]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=12,time(ms)=0.032,total_t(ms)=0.032,cost=0.007
+[0mtraj 1 success.
+plan_success=1
+total time:[42m9.7705e-05[0m,optimize:9.49e-05,refine:2.805e-06,avg_time=0.000167543
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[47;30m
+[drone 1 replan 5]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=24,time(ms)=0.107,total_t(ms)=0.107,cost=0.006
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000208116[0m,optimize:0.000207825,refine:2.91e-07,avg_time=0.000187455
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 6]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=30,time(ms)=0.138,total_t(ms)=0.138,cost=0.027
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000225037[0m,optimize:0.000223264,refine:1.773e-06,avg_time=0.000175757
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 6]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=24,time(ms)=0.092,total_t(ms)=0.092,cost=0.007
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.00019437[0m,optimize:0.000194119,refine:2.51e-07,avg_time=0.000188442
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 7]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=23,time(ms)=0.062,total_t(ms)=0.062,cost=0.009
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000133682[0m,optimize:0.000131869,refine:1.813e-06,avg_time=0.000170497
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 7]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=25,time(ms)=0.106,total_t(ms)=0.107,cost=0.003
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000212322[0m,optimize:0.000211992,refine:3.3e-07,avg_time=0.000191427
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 0 replan 8]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=11,time(ms)=0.029,total_t(ms)=0.029,cost=0.009
+[0mtraj 1 success.
+plan_success=1
+total time:[42m8.9851e-05[0m,optimize:8.8418e-05,refine:1.433e-06,avg_time=0.000161537
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 8]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=24,time(ms)=0.073,total_t(ms)=0.074,cost=0.001
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000149775[0m,optimize:0.000149444,refine:3.31e-07,avg_time=0.000186799
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 9]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=11,time(ms)=0.021,total_t(ms)=0.021,cost=0.007
+[0mtraj 1 success.
+plan_success=1
+total time:[42m8.429e-05[0m,optimize:8.405e-05,refine:2.4e-07,avg_time=0.000176548
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[FSM]: state: EXEC_TRAJ
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[FSM]: from REPLAN_TRAJ to WAIT_TARGET
+[TRIG]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 10]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=14,time(ms)=0.041,total_t(ms)=0.042,cost=0.011
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000159904[0m,optimize:0.000159553,refine:3.51e-07,avg_time=0.000175035
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: WAIT_TARGET
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 11]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=18,time(ms)=0.034,total_t(ms)=0.034,cost=0.028
+[0mtraj 1 success.
+plan_success=1
+total time:[42m0.000129156[0m,optimize:0.000128835,refine:3.21e-07,avg_time=0.000171212
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[FSM]: state: WAIT_TARGET
+[FSM]: state: EXEC_TRAJ
+[FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[47;30m
+[drone 1 replan 12]==============================================[0m
+[1;33mmulti-trajs=1[1;0m
+[32miter(+1)=12,time(ms)=0.023,total_t(ms)=0.023,cost=0.018
+[0mtraj 1 success.
+plan_success=1
+total time:[42m8.0163e-05[0m,optimize:7.9872e-05,refine:2.91e-07,avg_time=0.000164208
+refine_success=1
+[FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+terminate called after throwing an instance of 'boost::wrapexcept<boost::lock_error>'
+  what():  boost: mutex lock failed in pthread_mutex_lock: Invalid argument
+terminate called after throwing an instance of 'boost::wrapexcept<boost::lock_error>'
+  what():  boost: mutex lock failed in pthread_mutex_lock: Invalid argument
+
+[1mROS_MASTER_URI=http://127.0.0.1:42301[0m
+]2;/home/ego/course5735-work/verification.bHxa7M/smoke/course.generated.launch http://127.0.0.1:42301
+[1mprocess[drone_0_ego_planner_node-1]: started with pid [643][0m
+[1mprocess[drone_0_traj_server-2]: started with pid [644][0m
+[1mprocess[drone_0_poscmd_2_odom-3]: started with pid [645][0m
+[1mprocess[drone_0_odom_visualization-4]: started with pid [646][0m
+[1mprocess[drone_0_pcl_render_node-5]: started with pid [652][0m
+[1mprocess[drone_1_ego_planner_node-6]: started with pid [653][0m
+[1mprocess[drone_1_traj_server-7]: started with pid [654][0m
+[1mprocess[drone_1_poscmd_2_odom-8]: started with pid [656][0m
+[1mprocess[drone_1_odom_visualization-9]: started with pid [660][0m
+[1mprocess[drone_1_pcl_render_node-10]: started with pid [666][0m
+[drone_1_pcl_render_node-10] killing on exit
+[drone_1_odom_visualization-9] killing on exit
+[drone_1_poscmd_2_odom-8] killing on exit
+[drone_1_traj_server-7] killing on exit
+[drone_1_ego_planner_node-6] killing on exit
+[drone_0_pcl_render_node-5] killing on exit
+[drone_0_odom_visualization-4] killing on exit
+[drone_0_poscmd_2_odom-3] killing on exit
+[drone_0_traj_server-2] killing on exit
+[drone_0_ego_planner_node-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m
+... logging to /home/ego/course5735-work/verification.bHxa7M/smoke/ros_logs/2a52eb2e-efc2-11f1-8298-9fd67f594aaf/roslaunch-LAPTOP-HGBM2AEV-595.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://127.0.0.1:36779/[0m
+ros_comm version 1.17.4
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [605][0m
+[1mROS_MASTER_URI=http://127.0.0.1:42301/[0m
+]2;roscore http://127.0.0.1:42301/
+[1msetting /run_id to 2a52eb2e-efc2-11f1-8298-9fd67f594aaf[0m
+[1mprocess[rosout-1]: started with pid [618][0m
+started core service [/rosout]
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

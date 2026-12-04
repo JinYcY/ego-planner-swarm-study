@@ -1,0 +1,22 @@
+{
+  "routes": [
+    [
+      "P1",
+      "P2",
+      "P3",
+      "P6",
+      "P4"
+    ],
+    [
+      "P5"
+    ]
+  ],
+  "algorithm": "greedy",
+  "map_id": "training-facility-v1",
+  "estimated_per_drone_m": [
+    20.65880508508593,
+    4.004996878900157
+  ],
+  "estimated_longest_m": 20.65880508508593,
+  "estimated_total_m": 24.66380196398609
+}
